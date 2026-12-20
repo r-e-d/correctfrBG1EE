@@ -14131,7 +14131,7 @@ Larry, Darryl et Darryl.~
 @11788 = ~Rodnim~
 @11789 = ~Oh ! Le tenancier parlait au mage Ramazith, et voilà qu'il se met en rogne et qu'il conjure ces espèces de limons. De vilaines créatures, c'est le moins qu'on puisse dire !~
 @11790 = ~Espace disque insuffisant pour sauvegarder la partie.~
-@11791 = ~Le criminel Bassilus a été tué ! C'est à <CHARNAME> que nous devons cet acte d'héroïsme, qu'il soit toujours le bienvenu dans notre ville !~ "~Le criminel Bassilus a été tué ! C'est à <CHARNAME> que nous devons cet acte d'héroïsme, qu'elle soit toujours la bienvenue dans notre ville !~"
+@11791 = ~Le criminel Bassilus a été tué ! C'est à <CHARNAME> que nous devons cet acte d'héroïsme, qu'il soit toujours le bienvenu dans notre ville !~ ~~Le criminel Bassilus a été tué ! C'est à <CHARNAME> que nous devons cet acte d'héroïsme, qu'elle soit toujours la bienvenue dans notre ville !~~
 @11792 = ~Ours des montagnes~
 @11793 = ~Ours des montagnes~
 @11794 = ~délai écoulé~
@@ -32159,7 +32159,7 @@ Greg Scott - CoM_Solaufein
 Anders Svensson - hook71
 Nifft
 Christopher Ethier - Tresset~
-@24688 = %~ Interplay Productions ~
+@24688 = ~~~~~~ Interplay Productions ~
 
 ~ Vice-Présidente du Développement ~
 Trish June Wright
@@ -32177,8 +32177,8 @@ Greg "Moose" Baumeister * Marvic "Fury" Ambata
 ~ Testeurs Seniors de l'Assurance Qualité ~ 
 Stephen "Ice" Bokkes * Dave "Junga" Simon 
 Chad "Briareos" Nicholas * Dennis "Fragface" Presnell 
-Robert "Keyzer Soze" Lark%
-@24689 = %~ Testeurs de l'Assurance-Qualité ~ 
+Robert "Keyzer Soze" Lark~~~~~
+@24689 = ~~~~~~ Testeurs de l'Assurance-Qualité ~ 
 Matt "Gollem" Golembiewski * Donnie Cornwell * David "Golfer 2" Fleischmann 
 Mark "Fezzik" Pfeiffer * Jason "AC Hunter" Wang * Scot "Sgt" Humphreys 
 Lesley "Zorker" Mathieson * Damien Evans * Mark "Brentnor" Holtzclaw 
@@ -32200,7 +32200,7 @@ Bill "So-lo" Delk * Tom "The Major" Quast * Christian "Damon" Peak
 ~ Techniciens de Compatibilité ~ 
 Derek Gibbs * John Parker * Louie Iturzaeta 
 Ed Robles * Joshua Walters * John Parker 
-Louie Iturzaeta * Ed Robles%
+Louie Iturzaeta * Ed Robles~~~~~
 @24690 = "~ Supervision Sonore ~ 
 Charles Deenen * Craig Duman
 
@@ -32255,7 +32255,7 @@ Julian Cook (Marc Graue Studio)
 
 ~ Édition des Doublages ~ 
 Frank Szick * Kevin Frayser"
-@24692 = %~ Bioware Corp ~
+@24692 = ~~~~~~ Bioware Corp ~
 
 ~ Producteur ~ 
 Ray Muzyka
@@ -32281,8 +32281,8 @@ James Ohlen * Rob Bartel
 Matt "The Tube" Horvath
 
 ~ Édition ~ 
-Ray Muzyka%
-@24693 = %~ Conception Interface Fonctionnelle ~ 
+Ray Muzyka~~~~~
+@24693 = ~~~~~~ Conception Interface Fonctionnelle ~ 
 Scott Greig 
 Ray Muzyka
 
@@ -32302,7 +32302,7 @@ Gilles Beauparlant
 Dan Morris
 
 ~ Programmation de l'IA ~ 
-Mark "Sailor Moon is my b*tch" Darrah%
+Mark "Sailor Moon is my b*tch" Darrah~~~~~
 @24694 = "~ Programmeur Principal de l'Interface Graphique ~ 
 David Falkner
 
@@ -32346,7 +32346,7 @@ Don Yakielashek
 Stan Melax - Directeur de la Technologie 
 Gautam Karnik 
 Debbie Greig"
-@24695 = %~ Directeur Artistique ~ 
+@24695 = ~~~~~~ Directeur Artistique ~ 
 John Gallagher - Chef du Département de la Conception Artistique
 
 ~ Artiste Terrains Principal ~ 
@@ -32374,8 +32374,8 @@ Cass Scott
 
 ~ Modélistes ~ 
 Elben Schaefers * Jeremy Melchior * David Wilson 
-Scott Dakus * Trent Oster%
-@24696 = %~ Mise en Scène ~ 
+Scott Dakus * Trent Oster~~~~~
+@24696 = ~~~~~~ Mise en Scène ~ 
 Marcia Olson * Russell Rice * Dean Anderson 
 Elben Schaefers * Cass Scott
 
@@ -32400,7 +32400,7 @@ Tobyn Manthorpe
 
 ~ Techniciens de l'Animation ~ 
 Steve Gilmour * Tony de Waal * Henrik Vasquez * Rick Li 
-Larry Stevens * David Hibbeln%
+Larry Stevens * David Hibbeln~~~~~
 @24697 = "~ Animation Additionnelle ~ 
 Chris Alexander * Brett Hardin
 
@@ -32448,7 +32448,7 @@ Bien que de nombreux testeurs aient signalé des erreurs et proposé des suggest
 
 Dave Gross, auteur principal~
 @24700 = ~© 2018 Beamdog. © 2018 Hasbro, Inc. Tous Droits Réservés. Baldur's Gate, Donjons & Dragons, D&D, Wizards of the Coast, leurs logos respectifs, les Royaumes Oubliés, Siege of Dragonspear, et le disque dragon sont la propriété de Wizards of the Coast LLC aux États-Unis et dans les autres pays, et sont utilisés avec sa permission. Hasbro et son logo sont la propriété d'Hasbro, Inc. et sont utilisés avec sa permission. ©1998 BioWare Corp. Tous Droits Réservés. Bioware, le BioWare Infinity Engine et le logo BioWare sont la propriété de Bioware Corp. Black Isle Studios et le logo Black Isle Studios sont la propriété d'Interplay Entertainment Corp. Toutes les autres marques commerciales appartiennent à leurs propriétaires respectifs.~
-@24701 = %~ Traduction française ~
+@24701 = ~~~~~~ Traduction française ~
 
 ~ Chef de projet / Coordination ~
 Lionel "La Voix" Bayle-Denise
@@ -32474,7 +32474,7 @@ Marie-Violaine "Calawen" Polonowski
 ~ Remerciements du coordinateur et de l'équipe ~
 Mornagest, Zefklop, Isaya et la Communauté de la Couronne de Cuivre (www.baldursgateworld.fr/lacouronne/forum.php), pour le correctif VF de Baldur's Gate, qui nous a aidés à jalonner notre travail de relecture / contrôle-qualité des textes de Baldur's Gate.
 L'atelier de traductions La Bibliothèque des d'Oghmatiques, pour la traduction des news sur Baldur's Gate : Enhanced Edition, et pour le partage des ressources de traduction / relecture. 
-Toutes les personnes ayant signalé des défauts et proposé des corrections sur le forum : https://forums.beamdog.com/discussion/7935/le-topic-a-complaintes-et-suggestions-de-la-vf%
+Toutes les personnes ayant signalé des défauts et proposé des corrections sur le forum : https://forums.beamdog.com/discussion/7935/le-topic-a-complaintes-et-suggestions-de-la-vf~~~~~
 @24702 = "~ Traduction espagnole ~
 www.clandlan.net
 
@@ -32502,7 +32502,7 @@ Relecture :
 Memnoch 
 
 "
-@24703 = %~ Notes de traduction de la version espagnole ~
+@24703 = ~~~~~~ Notes de traduction de la version espagnole ~
 
 Un suivi continu de cette traduction est assuré par l'équipe de volontaires. Si vous repérez une erreur de traduction, veuillez la signaler dans l'un des forums de traduction suivants : www.clandlan.net ou www.baldursgate.com. 
 
@@ -32510,7 +32510,7 @@ Remerciements :
 - Tous les joueurs, les moddeurs et les traducteurs Baldur's Gate, qui ont fait vivre ce jeu depuis tout ce temps,
 - Les membres des forums de clandlan.net et de baldursgate.com, pour leur soutien à ce projet,
 - Les premiers traducteurs et correcteurs des textes de Baldur's Gate : Tales of the Sword Coast, et dont les pseudos apparaissent dans la section "Traduction de Tales of the Sword Coast", sur clandlan.net,
-- Et vous, qui jouez à ce jeu.%
+- Et vous, qui jouez à ce jeu.~~~~~
 @24704 = "~ Notes de traduction de la version française ~
 
 Les textes de Baldur's Gate : Enhanced Edition sont basés sur la traduction originale de Baldur's Gate, qui a fait l'objet de notre part d'une relecture approfondie. Pour nous aider à jalonner ce travail de relecture, nous nous sommes partiellement appuyés sur le Correctif VF de Zefklop, Mornagest, Isaya et la Communauté de la Couronne de Cuivre.
@@ -32533,7 +32533,7 @@ http://forum.baldursgate.com/discussion/23146/voix-francaises-pour-bgee-v1-2
 
 Nous leur adressons, au nom de tous les joueurs francophones, nos remerciements les plus sincères.
 (Notez que ces patchs ne concernent également que déjà présentes dans Baldur's Gate et son extension Tales of the Sword Coast)."
-@24705 = %~Baldur's Gate : Enhanced Edition~
+@24705 = ~~~~~~Baldur's Gate : Enhanced Edition~
 ~Traduction polonaise~
 
 Nouveau contenu
@@ -32564,7 +32564,7 @@ Filip Terenowski
 Krystian Walkiewicz 
 Wapniak 
 Bartłomiej Wypych
-Bartłomiej Rybiński%
+Bartłomiej Rybiński~~~~~
 @24706 = "~ Notes de traduction de la version polonaise ~
 
 La localisation polonaise de Baldur's Gate : Enhanced Edition est basée sur la traduction originale de CDProjekt. Nous avions pour objectif de relire et corriger autant d'erreurs que possible et d'assurer la cohérence des termes de jeu. Pour cela, nous nous sommes basés sur le vocabulaire utilisé dans Baldur's Gate 2, et, dans une moindre mesure, sur la traduction des jeux de la série Neverwinter Nights. En-dehors de la correction des fautes de frappe ou d'erreurs évidentes, nous avons autant que possible préservé la traduction de CDProjekt. Lorsque nous avons traduit les contenus de l'Enhanced Edition, nous nous sommes attachés à rester au plus près de la qualité de la traduction de l'éditeur polonais de Baldur's Gate.
@@ -32578,7 +32578,7 @@ Widzenie prawdy => Prawdziwe widzenie
 
 Si vous repérez une erreur, veuillez la signaler sur le forum :
 http://forum.baldursgate.com/discussion/7215/bledy-w-polskim-tlumaczeniu/p1"
-@24707 = %~ Traduction tchèque ~
+@24707 = ~~~~~~ Traduction tchèque ~
 
 ~ Traduction originale de Baldur's Gate + Tales of the Sword Coast ~
 
@@ -32593,7 +32593,7 @@ Jan Říha    *    Martin Schovanec    *    Jirka "Duff" Šimša    *    Luděk 
 Jan Spáčil    *    Marek Teplík    *    Milan Tuma    *    Marcus de Tycho
 Mira Vanek    *    Vlada Vecerek    *    Vašek Vymětalík    *    Zdeněk Zábranský 
 
-%
+~~~~~
 @24708 = "~ Notes de traduction de la version tchèque ~
 
 Nous espérons que vous apprécierez cette traduction tchèque. Même si nous avons apporté plusieurs corrections aux textes originaux, il se peut que vous rencontriez encore quelques erreurs de traduction. Si cela arrive, veuillez le signaler à rambousek@animefest.cz afin qu'elles soient corrigées au plus vite."
@@ -32700,7 +32700,7 @@ Manuel des Monstres II * Manuel des Plans
 Atlas Planaire
 
 Dans les cas où la traduction en italien d'un terme de jeu n'avait pas de précédent dans un manuel d'AD&D, nous nous sommes attachés à rester les plus fidèles possible au sens original du mot en anglais."
-@24715 = %~ Traduction japonaise ~
+@24715 = ~~~~~~ Traduction japonaise ~
 
 ~ Traduction originale de Baldur's Gate ~
 SEGA SAMMY HOLDINGS INC.
@@ -32735,7 +32735,7 @@ jpmod
 ~ Remerciements ~
 Eiji Nakabayashi 
 
-%
+~~~~~
 @24716 = ~~
 @24717 = "~ Traduction coréenne ~
 
@@ -32769,7 +32769,7 @@ La traduction coréenne recevra de constantes mises à jour après sa sortie off
 http://forum.baldursgate.com/categories/korean
 
 Même si cette traduction coréenne est officielle, elle a été réalisée  bénévolement par des amateurs. Il est donc inévitable qu'elle soit imparfaite. C'est pourquoi, si nous acceptons les retours et critiques constructifs, nous vous demandons de bien vouloir vous abstenir de tout commentaire agressif ou malveillant.~
-@24719 = %~ Traduction turque ~
+@24719 = ~~~~~~ Traduction turque ~
 
 ~ Chef de projet / Coordination ~
 Deniz "Shinorus" Edward Hooper
@@ -32812,11 +32812,11 @@ Kendisi bir Ejder olduğundan Uluç Sergün'e.
 
 Düzeltmenimizin Khalisisi Zeynep Negiş'e
 
-Çeviriye katılan Eda Anıl'a, Deniz Büyükonat'a, Cemre Kıvırcık'a, Egemen Görçek'e ve Boğaziçi Üniversitesi Gerçek Macera Oyunları Kulübüne teşekkür ederiz.%
+Çeviriye katılan Eda Anıl'a, Deniz Büyükonat'a, Cemre Kıvırcık'a, Egemen Görçek'e ve Boğaziçi Üniversitesi Gerçek Macera Oyunları Kulübüne teşekkür ederiz.~~~~~
 @24720 = "~ Notes de traduction de la version turque ~
 
 Je remercie tous les joueurs qui ont attendu patiemment la traduction turque. L'équipe de traduction de Baldur's Gate : Enhanced Edition a fait de son mieux, et continue de faire de son mieux, pour que les joueurs turcs puissent jouer à ce jeu classique dans notre langue maternelle. Si vous remarquez une erreur de traduction, nous vous invitons à nous le rapporter sur le forum officiel turc. Bon jeu..."
-@24721 = %~ Traduction allemande ~
+@24721 = ~~~~~~ Traduction allemande ~
 
 ~ Chef de projet / Coordination ~
 David Muellenborn
@@ -32849,7 +32849,7 @@ Thomas Temme
 Manuel Kracht 
 René Mumme 
 
-%
+~~~~~
 @24722 = "~ Notes de traduction de la version allemande ~
 
 Cette traduction est basée sur la localisation officielle de Baldur's Gate v1.3.5512, et sur le patch non-officiel des textes (v3.3 révisée) mis au point par Manuel Kracht et la Communauté allemande des forums Kerzenburg. Ce patch corrige de nombreuses erreurs de traduction et améliore les textes des menus et des descriptions des sorts et des objets (et date de 2008).
@@ -32862,7 +32862,7 @@ Nous sommes délibérément restés une équipe de traducteurs à effectif rédu
 Vous pouvez nous signaler toute erreur de traduction sur le forum officiel du jeu. Pour plus d'informations, veuillez consulter le lien : http://forum.baldursgate.com/categories/deutsch
 
 Version actuelle : v1.05 beta"
-@24723 = %~ Traduction russe ~
+@24723 = ~~~~~~ Traduction russe ~
 
 Pavel "prozh" Prozhikin
 Vladislav "DragonAttack" Kovnerov
@@ -32890,9 +32890,9 @@ Electrino
 Virake
 Deadmisha
 Danteron
-Bambucha%
+Bambucha~~~~~
 @24724 = ~Notes de traduction de la version russe~
-@24725 = %~ Traduction ukrainienne ~
+@24725 = ~~~~~~ Traduction ukrainienne ~
 SBT Group
 
 Coordinateur
@@ -32938,16 +32938,16 @@ Paulus_pdv
 Fafnir
 Misha
 
-Remerciements particuliers à l'équipe PlayUA%
+Remerciements particuliers à l'équipe PlayUA~~~~~
 @24726 = ~~
-@24727 = %~ Traduction portugaise (brésilienne) ~
+@24727 = ~~~~~~ Traduction portugaise (brésilienne) ~
 
 par Edson Belo de Oliveira Júnior
 
 ~ Remerciements ~
 Janaína Dias Gomes dos Santos, Fábio "Faldrath" Ribeiro, Stephan Martins Claudino da Rosa, Todd Sherrill, ainsi que les communautés Avengers of Balduran et Baldur's Gate.com pour leur soutien, leur inspiration et leurs encouragements à achever ce travail qui fut herculéen et néanmoins gratifiant. Je dédie ce travail à vous tous. Merci ! 
 
-%
+~~~~~
 @24728 = "~ Notes de traduction et glossaire de la version portugaise (brésilienne) ~
 
 A
@@ -50619,9 +50619,9 @@ Features:
 @33234 = ~Cities. They reek of corruption and filth.~ [bdtptoo]
 @33235 = ~I blame Phil.~ [bdtpto08]
 @33236 = ~Go bother my understudy instead.~ [bdtpto09]
-@33237 = ~placeholder~
-@33238 = ~placeholder~
-@33239 = ~placeholder~
+@33237 = ~<MINUTE> minutes~
+@33238 = ~<MINUTE> minute~
+@33239 = ~Not enough free storage space to save game to Cloud~
 @33240 = ~placeholder~
 @33241 = ~placeholder~
 @33242 = ~placeholder~
