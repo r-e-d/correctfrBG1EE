@@ -395,6 +395,12 @@ Soyez assez sympas avec vos collègues joueurs, moddeurs, traducteurs et relecte
 
 ## <a name="versions" id="versions"></a>Historique des versions
 
+#### Version 0.12 &nbsp;(20 décembre 2026)
+
+  - Corrections diverses mineures.
+  - Compatibilité avec la mise à jour 2.7.3 de Beamdog.
+  - Relecture complète de la mise à jour 0.11 de CorrectfrBG1EE.
+
 #### Version 0.11 &nbsp;(31 décembre 2025)
 
   - Révision de toutes les descriptions ainsi que les cartouches des sorts, capacités et capacités de haut niveau.
